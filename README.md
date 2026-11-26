@@ -1,4 +1,4 @@
-# @badzz88/baileys
+# BaileysSolareXx/baileys
 
 A high-performance WhatsApp Web library built on [Baileys](https://github.com/WhiskeySockets/Baileys), with critical paths accelerated via a [Rust WASM bridge](https://github.com/7ucg/whatsapp-rust-bridge).
 
@@ -13,8 +13,8 @@ A high-performance WhatsApp Web library built on [Baileys](https://github.com/Wh
 
 | | |
 |---|---|
-| 📦 **Package** | `@badzz88/baileys` |
-| 🏷️ **Version** | `8.5.3` |
+| 📦 **Package** | `BaileysSolareXx/baileys` |
+| 🏷️ **Version** | `1.0` |
 | 💬 **Telegram** | [t.me/FoxsSql](https://t.me/FoxsSql) |
 | 🐙 **GitHub** | [github.com/Badzz88](https://github.com/Badzz88) |
 
