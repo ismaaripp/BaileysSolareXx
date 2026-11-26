@@ -15,8 +15,8 @@ A high-performance WhatsApp Web library built on [Baileys](https://github.com/Wh
 |---|---|
 | 📦 **Package** | `BaileysSolareXx/baileys` |
 | 🏷️ **Version** | `1.0` |
-| 💬 **Telegram** | [t.me/FoxsSql](https://t.me/FoxsSql) |
-| 🐙 **GitHub** | [github.com/Badzz88](https://github.com/Badzz88) |
+| 💬 **Telegram** | [t.me/FoxsSql](https://t.me/Aripp112) |
+| 🐙 **GitHub** | [github.com/Badzz88](https://github.com/ismaaripp) |
 
 ---
 
@@ -96,9 +96,9 @@ A high-performance WhatsApp Web library built on [Baileys](https://github.com/Wh
 ## Installation
 
 ```bash
-npm install npm:@badzz88/baileys
+npm install npm:@BaileysSolareXx/baileys
 # or
-yarn add npm:@badzz88/baileys
+yarn add npm:@BaileysSolareXx/baileys
 ```
 
 **Requirements:** Node.js ≥ 20
